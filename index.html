@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Rupees to Dollar Converter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: lightblue;
+            margin-top: 100px;
+        }
+
+        h2 {
+            color: darkblue;
+            font-size: 30px;
+        }
+
+        input {
+            width: 250px;
+            padding: 12px;
+            font-size: 16px;
+            border: 2px solid darkblue;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+
+        h3 {
+            color: green;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Rupees to Dollar Converter</h2>
+
+    <input type="number" id="rupees" placeholder="Enter Rupees">
+
+    <br><br>
+
+    <button onclick="convert()">Convert to Dollars</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function convert() {
+
+            let rupees = Number(document.getElementById("rupees").value);
+
+            let dollar = rupees / 95;
+
+            document.getElementById("result").innerHTML =
+                "Dollar: $ " + dollar;
+
+            console.log(dollar);
+        }
+    </script>
+
+</body>
+
+</html>
